@@ -1,5 +1,5 @@
 {
- "key": "34e51fe4",
+ "key": "15727842",
  "stars": 18,
  "contributions": 577,
  "repos": 47,
@@ -206,7 +206,7 @@
    "url": "https://github.com/soctrungkien/ZaliaBetter",
    "text": "A Minecraft: Java Edition Launcher for Android",
    "fork": true,
-   "stars": 7,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -458,9 +458,16 @@
    "stars": 0,
    "language": "Java",
    "topics": [
-    "java",
-    "kotlin",
-    "telegram"
+    "android",
+    "android-app",
+    "android-application",
+    "app",
+    "application",
+    "fork",
+    "forked",
+    "forked-repo",
+    "forked-repository",
+    "forks"
    ]
   },
   {
