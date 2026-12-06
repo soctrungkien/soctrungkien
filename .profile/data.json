@@ -1,5 +1,5 @@
 {
- "key": "8e84f2a",
+ "key": "828c6d56",
  "stars": 18,
  "contributions": 589,
  "repos": 51,
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 16,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 14,
@@ -143,8 +106,21 @@
    {
     "c": 5,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -218,6 +194,18 @@
    "topics": []
   },
   {
+   "name": "ZaloXposed",
+   "url": "https://github.com/soctrungkien/ZaloXposed",
+   "text": "Xposed module for Zalo",
+   "fork": true,
+   "stars": 6,
+   "language": "Java",
+   "topics": [
+    "zalo",
+    "zalo-android"
+   ]
+  },
+  {
    "name": "ZaliaBetter",
    "url": "https://github.com/soctrungkien/ZaliaBetter",
    "text": "A Minecraft: Java Edition Launcher for Android",
@@ -234,18 +222,6 @@
     "zalith",
     "zalith-launcher",
     "zalithlauncher"
-   ]
-  },
-  {
-   "name": "ZaloXposed",
-   "url": "https://github.com/soctrungkien/ZaloXposed",
-   "text": "Xposed module for Zalo",
-   "fork": true,
-   "stars": 5,
-   "language": "Java",
-   "topics": [
-    "zalo",
-    "zalo-android"
    ]
   },
   {
