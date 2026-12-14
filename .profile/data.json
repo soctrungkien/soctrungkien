@@ -1,7 +1,7 @@
 {
- "key": "67f9d74d",
+ "key": "71258f73",
  "stars": 18,
- "contributions": 590,
+ "contributions": 570,
  "repos": 52,
  "followers": 10,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 8
  },
  "pins": [
@@ -303,7 +307,7 @@
   {
    "name": "Hihigram",
    "url": "https://github.com/soctrungkien/Hihigram",
-   "text": "A fork of NagramXF with additional features.",
+   "text": "Telegram, but better: more features, more control, more customization.",
    "fork": true,
    "stars": 1,
    "language": "Java",
