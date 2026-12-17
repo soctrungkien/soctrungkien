@@ -1,5 +1,5 @@
 {
- "key": "143c5ad0",
+ "key": "a3275cb5",
  "stars": 18,
  "contributions": 570,
  "repos": 52,
@@ -272,6 +272,26 @@
    ]
   },
   {
+   "name": "Hihigram",
+   "url": "https://github.com/soctrungkien/Hihigram",
+   "text": "Telegram, but better: more features, more control, more customization.",
+   "fork": true,
+   "stars": 2,
+   "language": "Java",
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "app",
+    "application",
+    "fork",
+    "forked",
+    "forked-repo",
+    "forked-repository",
+    "forks"
+   ]
+  },
+  {
    "name": "hosts",
    "url": "https://github.com/soctrungkien/hosts",
    "text": "An automated repository that compiles and generates a high-performance hosts blocklist to defeat ads, trackers, and telemetry.",
@@ -315,26 +335,6 @@
    "stars": 2,
    "language": "Lua",
    "topics": []
-  },
-  {
-   "name": "Hihigram",
-   "url": "https://github.com/soctrungkien/Hihigram",
-   "text": "Telegram, but better: more features, more control, more customization.",
-   "fork": true,
-   "stars": 1,
-   "language": "Java",
-   "topics": [
-    "android",
-    "android-app",
-    "android-application",
-    "app",
-    "application",
-    "fork",
-    "forked",
-    "forked-repo",
-    "forked-repository",
-    "forks"
-   ]
   },
   {
    "name": "AdAway-Community-Monet",
