@@ -1,10 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/soctrungkien/scriptroblox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scriptroblox-dark.svg"><img src="assets/project-scriptroblox-light.svg" width="49%" alt="scriptroblox"></picture></a>&nbsp;<a href="https://github.com/soctrungkien/KeyGen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-keygen-dark.svg"><img src="assets/project-keygen-light.svg" width="49%" alt="KeyGen"></picture></a>
-
-<a href="https://github.com/soctrungkien/Meme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-meme-dark.svg"><img src="assets/project-meme-light.svg" width="49%" alt="Meme"></picture></a>&nbsp;<a href="https://github.com/soctrungkien/CreatePage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-createpage-dark.svg"><img src="assets/project-createpage-light.svg" width="49%" alt="CreatePage"></picture></a>
-
-<a href="https://github.com/soctrungkien/GAG-Calc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gag-calc-dark.svg"><img src="assets/project-gag-calc-light.svg" width="49%" alt="GAG-Calc"></picture></a>&nbsp;<a href="https://github.com/soctrungkien/soctrungkien.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-soctrungkien-github-io-dark.svg"><img src="assets/project-soctrungkien-github-io-light.svg" width="49%" alt="soctrungkien.github.io"></picture></a>
+<a href="https://github.com/soctrungkien/This-is-Recorder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-this-is-recorder-dark.svg"><img src="assets/project-this-is-recorder-light.svg" width="49%" alt="This-is-Recorder"></picture></a>&nbsp;<a href="https://github.com/soctrungkien/Hihigram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hihigram-dark.svg"><img src="assets/project-hihigram-light.svg" width="49%" alt="Hihigram"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Hoạt động trên GitHub"></picture>
 

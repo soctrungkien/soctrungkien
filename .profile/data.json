@@ -1,5 +1,5 @@
 {
- "key": "842ef5d4",
+ "key": "dce430f1",
  "stars": 18,
  "contributions": 570,
  "repos": 52,
@@ -149,58 +149,43 @@
  },
  "pins": [
   {
-   "name": "scriptroblox",
-   "url": "https://github.com/soctrungkien/scriptroblox",
-   "text": "",
+   "name": "This-is-Recorder",
+   "url": "https://github.com/soctrungkien/This-is-Recorder",
+   "text": "This is Recorder là ứng dụng quay màn hình Android viết bằng Kotlin, giao diện Miuix hiện đại. Hỗ trợ 2 chế độ Chuẩn (MediaProjection) và Screenrecord (ADB/Shizuku/Root) không cần hộp thoại cấp quyền, tùy chỉnh âm thanh linh hoạt, hiệu ứng kính mờ và mã nguồn mở MIT.",
    "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "miuix",
+    "recorder",
+    "recorder-app",
+    "root",
+    "this",
+    "thisis"
+   ]
+  },
+  {
+   "name": "Hihigram",
+   "url": "https://github.com/soctrungkien/Hihigram",
+   "text": "Telegram, but better: more features, more control, more customization.",
+   "fork": true,
    "stars": 2,
-   "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "KeyGen",
-   "url": "https://github.com/soctrungkien/KeyGen",
-   "text": "Phần mềm tạo key",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "Meme",
-   "url": "https://github.com/soctrungkien/Meme",
-   "text": "Lấy meme ngẫu nhiên nhờ api phimtat.vn",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "CreatePage",
-   "url": "https://github.com/soctrungkien/CreatePage",
-   "text": "Create a page free",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "GAG-Calc",
-   "url": "https://github.com/soctrungkien/GAG-Calc",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "soctrungkien.github.io",
-   "url": "https://github.com/soctrungkien/soctrungkien.github.io",
-   "text": "My Apps",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
+   "language": "Java",
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "app",
+    "application",
+    "fork",
+    "forked",
+    "forked-repo",
+    "forked-repository",
+    "forks"
+   ]
   }
  ],
  "all": [
