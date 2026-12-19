@@ -1,5 +1,5 @@
 {
- "key": "dce430f1",
+ "key": "bdebca10",
  "stars": 18,
  "contributions": 570,
  "repos": 52,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {
