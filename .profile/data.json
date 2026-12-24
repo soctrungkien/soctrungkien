@@ -1,8 +1,8 @@
 {
- "key": "59fd16c",
+ "key": "4d31974",
  "stars": 18,
- "contributions": 566,
- "repos": 51,
+ "contributions": 569,
+ "repos": 52,
  "followers": 10,
  "languages": [
   [
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   218162
+   249151
   ],
   [
    "C++",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 5,
     "day": 24,
     "today": true
    },
@@ -462,6 +462,22 @@
    "stars": 1,
    "language": null,
    "topics": []
+  },
+  {
+   "name": "any-to-openai",
+   "url": "https://github.com/soctrungkien/any-to-openai",
+   "text": "Turn any external API or website into an OpenAI-compatible API with a single .py adapter in /modules, served at /{module}/v1/....",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "any",
+    "api",
+    "apiai",
+    "openai-api",
+    "openai-proxy",
+    "proxy"
+   ]
   },
   {
    "name": "morphe-patches",
