@@ -1,5 +1,5 @@
 {
- "key": "e5dab293",
+ "key": "109c2a49",
  "stars": 18,
  "contributions": 569,
  "repos": 52,
@@ -605,8 +605,8 @@
    "topics": []
   },
   {
-   "name": "libHihiPatch",
-   "url": "https://github.com/soctrungkien/libHihiPatch",
+   "name": "libHihiMC",
+   "url": "https://github.com/soctrungkien/libHihiMC",
    "text": "For my Minecraft mod",
    "fork": true,
    "stars": 0,
